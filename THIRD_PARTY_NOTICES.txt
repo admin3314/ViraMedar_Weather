@@ -1,0 +1,8 @@
+OpenWeatherMap client source:
+Copyright (c) 2018 ThingPulse Ltd.
+MIT License. See license header in source files.
+
+Json Streaming Parser dependency:
+Copyright (c) 2015 Daniel Eichhorn.
+MIT License.
+Repository: https://github.com/squix78/json-streaming-parser
