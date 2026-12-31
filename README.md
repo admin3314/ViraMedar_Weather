@@ -2,7 +2,7 @@
 
 ESP8266 weather display library for Wemos D1 mini, with an OLED interface and an editable web dashboard.
 
-**Author:** Mostafa MirMousavi  
+**Author:** Mostafa MirMousavi (ViraMedar)
 **Project:** ViraMedar — [@viramedar](https://github.com/admin3314)  
 **Target:** ESP8266  
 **Release:** 1.1.0  
