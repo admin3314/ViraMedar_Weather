@@ -1,4 +1,4 @@
- // طراحی و برنامه‌نویسی: سید مصطفی میر موسوی | ViraMedar | @viramedar
+ // طراحی و برنامه‌نویسی: مصطفی میرموسوی (ویرامدار) | @viramedar
 #include <Arduino.h>
 #include <Wire.h>
 #include <ViraMedar_Weather.h>
